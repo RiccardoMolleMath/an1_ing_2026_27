@@ -60,12 +60,12 @@ A.A. 2026-27
 *) Calcolo delle funzioni iperboliche inverse e relative derivate
 *) Teorema di De L'Hospital nel caso 0/0
 *) Sviluppo di Taylor con resto di Peano
-
-Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
-
 *) Derivate successive nello studio dei punti critici
 *) Sviluppo di Taylor con resto di Lagrange
 *) Irrazionalita'del numero di nepero
+
+Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
+
 *) Proprieta' del coniugato nei complessi
 *) Proprieta' del modulo nei complessi
 *) Estrazione di radici nei complessi
