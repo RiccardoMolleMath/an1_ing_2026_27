@@ -62,7 +62,7 @@ A.A. 2026-27
 *) Sviluppo di Taylor con resto di Peano
 *) Derivate successive nello studio dei punti critici
 *) Sviluppo di Taylor con resto di Lagrange
-*) Irrazionalita'del numero di nepero
+*) Irrazionalita' del numero di nepero
 
 Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
 
