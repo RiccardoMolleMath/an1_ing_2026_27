@@ -66,6 +66,7 @@ A.A. 2026-27
 
 Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
 
+*) C non e' un campo ordinato
 *) Proprieta' del coniugato nei complessi
 *) Proprieta' del modulo nei complessi
 *) Estrazione di radici nei complessi
