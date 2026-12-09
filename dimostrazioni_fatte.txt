@@ -63,12 +63,12 @@ A.A. 2026-27
 *) Derivate successive nello studio dei punti critici
 *) Sviluppo di Taylor con resto di Lagrange
 *) Irrazionalita' del numero di nepero
-
-Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
-
 *) C non e' un campo ordinato
 *) Proprieta' del coniugato nei complessi
 *) Proprieta' del modulo nei complessi
+
+Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
+
 *) Estrazione di radici nei complessi
 *) Scomposizione di un polinomio di secondo grado nei complessi
 *) Corollario del teorema fondamentale dell'algebra relativo ai polinomi a coefficienti reali
