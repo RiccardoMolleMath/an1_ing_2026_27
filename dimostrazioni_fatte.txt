@@ -69,7 +69,7 @@ A.A. 2026-27
 *) Estrazione di radici nei complessi
 *) Scomposizione di un polinomio di secondo grado nei complessi
 *) Corollario del teorema fondamentale dell'algebra relativo ai polinomi a coefficienti reali
-*) Lemma per definizione dell'integrale definito
+*) Lemma per la definizione dell'integrale definito
 
 Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
 
