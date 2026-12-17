@@ -70,20 +70,23 @@ A.A. 2026-27
 *) Scomposizione di un polinomio di secondo grado nei complessi
 *) Corollario del teorema fondamentale dell'algebra relativo ai polinomi a coefficienti reali
 *) Lemma per la definizione dell'integrale definito
+*) Criteri di integrabilita' (Teorema 7.10 del testo di riferimento)
+
+*) Continuita' della funzione integrale
+*) Primo teorema fondamentale del calcolo integrale
+*) Secondo teorema fondamentale del calcolo integrale
+*) Integrazione per parti e per sostituzione
+
 
 Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
 
-*) Criteri di integrabilita' (Teorema 7.10 del testo di riferimento)
 *) Additivita' dell'integrale rispetto al dominio di integrazione
 *) Integrabilita' delle funzioni monotone
 *) Integrabilita' delle funzioni continue
 *) Linearita' e monotonia dell'integrale
 *) Integrabilita' della parte positiva, negativa e valore assoluto
 *) Teorema della media integrale
-*) Continuita' della funzione integrale
-*) Primo teorema fondamentale del calcolo integrale
-*) Secondo teorema fondamentale del calcolo integrale
-*) Integrazione per parti e per sostituzione
+
 *) Criterio di confronto per convergenza integrali impropri
 *) Criterio di confronto asintotici per convergenza integrali impropri
 *) Assoluta convergenza di integrali impropri implica convergenza semplice
