@@ -81,11 +81,11 @@ A.A. 2026-27
 *) Secondo teorema fondamentale del calcolo integrale
 *) Integrazione per parti e per sostituzione
 *) Teorema della media integrale
+*) Criterio di confronto per convergenza integrali impropri
+*) Criterio di confronto asintotici per convergenza integrali impropri
 
 Ulteriori dimostrazioni spiegate nel passato anno accademico e che verranno probabilmente svolte anche quest'anno:
 
-*) Criterio di confronto per convergenza integrali impropri
-*) Criterio di confronto asintotici per convergenza integrali impropri
 *) Assoluta convergenza di integrali impropri implica convergenza semplice
 *) Soluzione EDO lineari del primo ordine
 *) Struttura delle soluzioni delle EDO lineari (meno dimensione)
